@@ -1,0 +1,14 @@
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return "Hello Students! CI/CD Pipeline Working! Welcome to DevOps with Jenkins and Docker. This is a simple Flask application."
+
+@app.route('/about')
+def about():
+    return "This is a simple DevOps project using Jenkins and Docker."
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
